@@ -1,6 +1,6 @@
 # Ichrolic Dictionary
 
-Auto-generated from dictionary.json on Wed Dec 30 13:30:30 UTC 2026
+Auto-generated from dictionary.json on Wed Dec 30 23:10:34 UTC 2026
 
 ## Translations (633 main entries + 1749 synonyms)
 
